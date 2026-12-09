@@ -697,8 +697,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Output Unguided 1](<https://github.com/BayusatrioSuryanovicIbrahim/PRAKTIKUM-STRUKTUR-DATA/blob/main/MODUL%209%20%26%2010/UNGUIDED/UNGUIDED%201/Tangkapan%20Layar%202026-12-08%20pukul%2022.11.52.png>)
-
+https://github.com/apdalalien-stack/LAPRAK-STRUKDAT/blob/main/WEEK10%2611/Unguided/Unguided-1/1796833424581.jpg
 ### penjelasan unguided 1 
 Mengimplementasikan Binary Search Tree menggunakan linked list. Setiap node memiliki nilai, pointer ke anak kiri, dan pointer ke anak kanan. Fungsi alokasi digunakan untuk membuat node baru, sedangkan fungsi insertNode menyisipkan data secara rekursif dengan nilai lebih kecil ditempatkan di anak kiri dan nilai lebih besar di anak kanan.
 
@@ -850,7 +849,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Output Unguided 2](<https://github.com/BayusatrioSuryanovicIbrahim/PRAKTIKUM-STRUKTUR-DATA/blob/main/MODUL%209%20%26%2010/UNGUIDED/UNGUIDED%202/Tangkapan%20Layar%202026-12-08%20pukul%2022.15.52.png>)
+https://github.com/apdalalien-stack/LAPRAK-STRUKDAT/tree/main/WEEK10%2611/Unguided/Unguided-2
 
 ### penjelasan unguided 2
 Mengembangkan Binary Search Tree untuk menghitung informasi pada seluruh node. Fungsi hitungJumlahNode menjumlahkan satu node akar beserta jumlah node pada subpohon kiri dan kanan secara rekursif.
@@ -1044,7 +1043,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Output Unguided 3](<https://github.com/BayusatrioSuryanovicIbrahim/PRAKTIKUM-STRUKTUR-DATA/blob/main/MODUL%209%20%26%2010/UNGUIDED/UNGUIDED%203/Tangkapan%20Layar%202026-12-08%20pukul%2022.19.20.png>)
+https://github.com/apdalalien-stack/LAPRAK-STRUKDAT/tree/main/WEEK10%2611/Unguided/Unguided-3
 
 ### penjelasan unguided 3
 Menampilkan isi Binary Search Tree dengan tiga metode traversal, yaitu in-order, pre-order, dan post-order. Traversal in-order mengunjungi subpohon kiri, node saat ini, kemudian subpohon kanan sehingga menghasilkan data dari nilai terkecil hingga terbesar.
